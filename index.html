@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Courtney R. Martha | Author Visibility and Book Marketing Specialist</title>
+  <meta name="description" content="Courtney R. Martha helps authors build long term reader relationships with ethical book marketing, curated placements, and heartfelt visibility strategies. Trusted, personal, and results focused." />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&family=Caveat:wght@400&display=swap" rel="stylesheet">
+
+  <!-- AOS for scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --navy: #1E1E2F;
+      --gold: #C6A664;
+      --cream: #FAF7F2;
+      --blush: #EBD6CB;
+      --muted: #6E6B63;
+      --max-width: 1100px;
+      --radius: 12px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Open Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--navy);
+      background:linear-gradient(180deg,var(--cream) 0%, #fff 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+    }
+    a{color:var(--navy);text-decoration:none}
+    .container{max-width:var(--max-width);margin:0 auto;padding:36px 20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo-circle{width:56px;height:56px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-family:'Playfair Display',serif}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{padding:8px 10px;border-radius:8px}
+    nav a.cta{background:var(--gold);color:#fff}
+
+    /* Hero */
+    .hero{min-height:74vh;display:flex;align-items:center;padding-top:8px}
+    .hero-inner{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center}
+    .hero h1{font-family:'Playfair Display',serif;font-size:40px;margin:0;color:var(--navy);line-height:1.06}
+    .hero p.lead{margin:14px 0;font-size:18px;color:var(--muted)}
+    .hero .small-mission{font-style:italic;color:var(--muted);margin-top:6px}
+    .cta{background:var(--gold);color:#fff;border:none;padding:12px 20px;border-radius:10px;font-weight:700;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease}
+    .cta:hover{transform:scale(1.03);box-shadow:0 10px 30px rgba(198,166,100,0.16)}
+    .social-proof{font-weight:600;color:var(--navy);margin-top:10px}
+
+    .hero-card{background:#fff;padding:22px;border-radius:var(--radius);box-shadow:0 8px 32px rgba(30,30,47,0.06)}
+    .hero-card h3{margin:0 0 8px 0}
+    .hero-card p{margin:0;color:var(--muted);font-size:15px}
+
+    /* About */
+    .about{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:start;padding:40px 0}
+    .portrait{width:320px;height:420px;border-radius:var(--radius);background:linear-gradient(180deg,#fff,#faf7f2);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 34px rgba(30,30,47,0.06);overflow:hidden}
+    .portrait img{width:100%;height:100%;object-fit:cover}
+    .about p{color:var(--muted);margin-bottom:12px}
+    .credentials{background:#fff;padding:14px;border-radius:10px;box-shadow:0 8px 30px rgba(30,30,47,0.04);margin-top:12px}
+
+    /* Services */
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:20px 0}
+    .service-card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 8px 28px rgba(30,30,47,0.04);transition:transform .32s ease,box-shadow .32s ease}
+    .service-card:hover{transform:translateY(-8px);box-shadow:0 18px 48px rgba(30,30,47,0.08)}
+    .service-card h4{margin-top:6px;margin-bottom:8px}
+    .service-icon{width:56px;height:56px;border-radius:10px;background:linear-gradient(180deg,var(--gold),#b88f45);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;flex-shrink:0}
+    .service-result{color:var(--muted);font-size:14px;margin-top:8px}
+
+    /* Featured books */
+    .featured{display:flex;gap:12px;overflow:auto;padding:12px 0}
+    .featured img{height:140px;border-radius:8px;box-shadow:0 6px 20px rgba(30,30,47,0.04)}
+
+    /* Testimonials */
+    .testimonials{padding:32px 0}
+    .testimonials .card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 8px 28px rgba(30,30,47,0.04);max-width:880px;margin:12px auto}
+    .quote{font-size:18px;color:var(--navy);margin:0 0 10px 0}
+    .t-author{font-weight:700;color:var(--muted)}
+    .testimonial-meta{display:flex;gap:12px;align-items:center;margin-top:10px}
+    .meta-img{width:56px;height:56px;border-radius:8px;overflow:hidden;flex-shrink:0}
+    .meta-img img{width:100%;height:100%;object-fit:cover}
+
+    /* Why trust */
+    .trust-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:22px 0}
+    .trust-item{background:#fff;padding:16px;border-radius:10px;text-align:center;box-shadow:0 6px 20px rgba(30,30,47,0.04)}
+    .trust-item .icon{font-size:18px;margin-bottom:8px}
+    .case-highlight{background:#fff;padding:14px;border-radius:10px;box-shadow:0 8px 28px rgba(30,30,47,0.04);margin-top:12px}
+
+    /* Contact */
+    .contact{background:linear-gradient(180deg,#fff,#faf7f2);padding:28px;border-radius:var(--radius);margin-top:18px}
+    .contact .contact-inner{display:grid;grid-template-columns:300px 1fr;gap:18px;align-items:start}
+    .contact form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .contact input,.contact textarea{padding:12px;border-radius:10px;border:1px solid #e7e4df;font-family:inherit}
+    .contact textarea{grid-column:1/3;min-height:140px}
+    .submit{grid-column:2/3;justify-self:end;padding:12px 18px;background:var(--navy);color:#fff;border-radius:10px;border:none;font-weight:700}
+    .contact .intro{color:var(--muted);margin-bottom:12px}
+
+    /* Extras */
+    .extras-grid{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+
+    /* Footer */
+    footer{padding:26px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero-inner{grid-template-columns:1fr}
+      .about{grid-template-columns:1fr}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .trust-grid{grid-template-columns:repeat(2,1fr)}
+      .contact .contact-inner{grid-template-columns:1fr}
+      .contact textarea{grid-column:1}
+    }
+    @media (max-width:560px){
+      header{padding:10px 0}
+      .services-grid{grid-template-columns:1fr}
+      .trust-grid{grid-template-columns:1fr}
+      .hero h1{font-size:28px}
+      .contact form{grid-template-columns:1fr}
+      .submit{grid-column:auto}
+    }
+
+    /* signature svg */
+    .signature{display:block;margin-top:18px;width:260px;height:80px}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="logo-circle" aria-hidden="true">CM</div>
+      <div>
+        <div style="font-weight:700">Courtney R. Martha</div>
+        <div style="font-size:13px;color:var(--muted)">Author Visibility and Book Marketing Specialist</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why">Why Trust</a>
+      <a href="#testimonials">Testimonials</a>
+      <a class="cta" href="#contact">Start a Conversation</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-inner">
+        <div data-aos="fade-up">
+          <h1>Helping Authors Turn Great Books into Recognized, Loved, and Lasting Successes</h1>
+          <p class="lead">Warm, ethical, and effective book marketing that connects your story with readers who truly care.</p>
+          <div class="small-mission">Because every meaningful story deserves to be seen, shared, and remembered.</div>
+          <div class="social-proof">Trusted by 200 plus authors and communities across genres.</div>
+
+          <div style="margin-top:18px">
+            <button class="cta" id="ctaTop">Let us start building your book's visibility</button>
+          </div>
+
+          <div style="margin-top:12px;color:var(--muted);font-size:14px">
+            Include a warm professional photo near this message to increase trust. Replace the placeholder portrait in About with a headshot.
+          </div>
+        </div>
+
+        <aside class="hero-card" data-aos="fade-left" aria-labelledby="hero-card-title">
+          <h3 id="hero-card-title">Signature Service</h3>
+          <p>Personalized book placement, visibility strategy, and ongoing reader engagement for authors who want real connection and long term results.</p>
+          <hr style="border:none;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:14px 0;border-radius:6px">
+          <h4>Quick facts</h4>
+          <p style="color:var(--muted);margin:6px 0">Direct author support. Thoughtful campaigns. Long term visibility plans.</p>
+          <div style="margin-top:12px;color:var(--muted);font-size:14px">Featured work, case highlights, and clear results available on request.</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="container about" id="about">
+      <div class="portrait" data-aos="fade-right" aria-hidden="true">
+        <!-- Replace with headshot.jpg -->
+        <img src="profileee.jpg" alt="Warm portrait of Courtney R. Martha smiling">
+      </div>
+      <div data-aos="fade-left">
+        <h2>About Courtney</h2>
+        <p>Hello, I am Courtney R. Martha. For over a decade I have helped authors bring their books into the hands of readers who love to talk, think, and share. My approach is personal, thoughtful, and results focused. I do not rely on tricks or quick spikes. I build lasting reader relationships and guide authors to sustainable visibility.</p>
+
+        <p>I began by introducing books to trusted reading communities and book clubs. Over time my work grew to include author branding, publicity support, digital promotion, review programs, and long term visibility plans. Everything I do is guided by care, clarity, and respect for both authors and readers.</p>
+
+        <div class="credentials" aria-label="Credentials">
+          <strong>Credentials and experience</strong>
+          <ul style="margin:8px 0 0 18px;color:var(--muted)">
+            <li>10 plus years supporting authors through clubs, libraries, and reading networks</li>
+            <li>Connected with over 10,000 book club moderators and engaged reader groups</li>
+            <li>Hundreds of personalized placements and author campaigns with measurable engagement</li>
+          </ul>
+        </div>
+
+        <p style="color:var(--muted);margin-top:12px">I will read your message personally and respond with a thoughtful plan. Working together feels like having a calm, strategic partner who believes in your book as much as you do.</p>
+
+        <p style="color:var(--muted)">Short video suggestion: include an 8 to 12 second clip titled portrait-video.mp4 where you say hello and invite authors to write.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="container" id="services">
+      <h2 data-aos="fade-up">Services</h2>
+      <p data-aos="fade-up" style="color:var(--muted);max-width:760px">Choose a single service or a full strategy. Every plan is personalized and built to fit your story.</p>
+
+      <div class="services-grid" data-aos="fade-up">
+        <div class="service-card" data-aos="fade-up">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div class="service-icon" aria-hidden="true">BC</div>
+            <div>
+              <h4>Visibility and Placement</h4>
+              <p style="color:var(--muted);margin:6px 0">Personal introductions to reader communities, book clubs, and librarian networks.</p>
+              <div class="service-result">Books I place are often chosen as featured reads with meaningful follow up discussions and a boost in early reader reviews.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="60">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div class="service-icon" aria-hidden="true">ST</div>
+            <div>
+              <h4>Strategy and Consultation</h4>
+              <p style="color:var(--muted);margin:6px 0">One on one planning sessions, marketing audits, launch timelines, and year long roadmaps.</p>
+              <div class="service-result">You receive a clear, realistic plan you can follow and measure.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="120">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div class="service-icon" aria-hidden="true">DM</div>
+            <div>
+              <h4>Digital Promotion and Audience Growth</h4>
+              <p style="color:var(--muted);margin:6px 0">Social media guidance, newsletter planning, content ideas, and targeted outreach to book influencers.</p>
+              <div class="service-result">A growth plan that increases sign ups, interactions, and discoverability while keeping your voice true.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="180">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div class="service-icon" aria-hidden="true">RV</div>
+            <div>
+              <h4>Review and Endorsement Support</h4>
+              <p style="color:var(--muted);margin:6px 0">Ethical early reader programs, thoughtful reviewer outreach, and endorsement coordination.</p>
+              <div class="service-result">Authentic reviews and endorsements that help other readers trust your book.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="240">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div class="service-icon" aria-hidden="true">BR</div>
+            <div>
+              <h4>Brand and Profile Development</h4>
+              <p style="color:var(--muted);margin:6px 0">Author bios, Amazon and Goodreads optimization, press kit creation, and website copy.</p>
+              <div class="service-result">A polished, consistent presence that invites trust and discovery.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div class="service-icon" aria-hidden="true">PR</div>
+            <div>
+              <h4>Publicity and Partnerships</h4>
+              <p style="color:var(--muted);margin:6px 0">Podcast and blog features, speaking prep, library partnerships, and festival introductions.</p>
+              <div class="service-result">Opportunities that expand your voice into media and community stages.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;color:var(--muted)">Icons help readers scan quickly. Replace the two letter icons with custom icons when ready.</div>
+      <div style="margin-top:18px">
+        <button class="cta" onclick="location.href='#contact'">Want a tailored plan? Reply with yes and your book title</button>
+      </div>
+    </section>
+
+    <!-- FEATURED BOOKS -->
+    <section class="container" data-aos="fade-up" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Books I Have Connected with Readers</h2>
+      <div class="featured" role="list" aria-label="Featured book covers">
+        <img src="91EKxIZ6kTL._SL1500_.jpg" alt="An Echo in the Darkness: The Mark of the Lion, Book 2" role="listitem">
+        <img src="91qIppc9YDL._SL1500_.jpg" alt="Timeline: A Novel" role="listitem">
+        <img src="61ALyn5SZgL._SL1500_.jpg" alt="The Lost World: A Novel (Jurassic Park)" role="listitem">
+      </div>
+      <div style="color:var(--muted);margin-top:8px">Hover a cover to see a short result note and link to the case highlight once assets are added.</div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="container testimonials" id="testimonials">
+      <h2 data-aos="fade-up">What Authors Say</h2>
+
+      <div class="card" data-aos="fade-up">
+        <p class="quote">Before I worked with Courtney I felt invisible. I had tried ads and giveaways that brought a few clicks but no real readers. Courtney listened and created a plan that matched my book to the right discussion groups. Within weeks book club members were talking about scenes I thought only my family would notice. The conversations led to reviews and a slow steady lift in interest. Courtney cares and she knows how to help.</p>
+        <div class="testimonial-meta">
+          <div class="meta-img"><img src="jn6g41c9187of40chao1vsvjfg._SY450_CR0,0,450,450_.jpg" alt="Claire M. portrait"></div>
+          <div>
+            <div class="t-author">Michael Crichton</div>
+            <div style="color:var(--muted);font-size:13px">Selected by three clubs in five weeks, ongoing engagement afterwards</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up" style="margin-top:18px">
+        <p class="quote">I was skeptical about another marketing service, but Courtney changed my mind. She did not promise instant viral success. She offered real outreach, genuine connections, and careful follow up. My novel was chosen for two featured reads, and the club discussions led to more newsletter sign ups and reader reviews. Her approach is honest and effective.</p>
+        <div class="testimonial-meta">
+          <div class="meta-img"><img src="8jmqhdglm2fji0llqk6k0s1vco._SY450_CR0,0,450,450_.jpg" alt="R. Fields portrait"></div>
+          <div>
+            <div class="t-author">R. Fields, Romance Author</div>
+            <div style="color:var(--muted);font-size:13px">Two featured club selections and lasting reader engagement</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up" style="margin-top:18px">
+        <p class="quote">Working with Courtney felt like finally having a trusted friend in the industry. She took the time to understand the heart of my book and built a plan with small clear steps. The result was not only more readers but readers who talked, shared, and recommended the book to others. I recommend her to any author who wants visibility done with integrity.</p>
+        <div class="testimonial-meta">
+          <div class="meta-img"><img src="bisglk1ujq362bkvr7ororu8nq._SY450_CR0,0,450,450_.jpg" alt="D. Brooks portrait"></div>
+          <div>
+            <div class="t-author">D. Brooks, Nonfiction Author</div>
+            <div style="color:var(--muted);font-size:13px">Sustained engagement and quality conversations</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:12px"><a href="#more-tests">Read more testimonials</a></div>
+    </section>
+
+
+
+
+    
+    <!-- WHY TRUST -->
+    <section class="container" id="why" data-aos="fade-up">
+      <h2>Why Authors Trust Courtney</h2>
+      <p style="color:var(--muted);max-width:760px">Authors trust me because my work is rooted in integrity, care, and real community. I build relationships where books become part of meaningful conversation.</p>
+
+      <div class="trust-grid" role="list">
+        <div class="trust-item" data-aos="zoom-in" role="listitem"><div class="icon">✓</div><div style="color:var(--muted);font-size:14px;margin-top:8px">Authenticity</div></div>
+        <div class="trust-item" data-aos="zoom-in" data-aos-delay="60" role="listitem"><div class="icon">✓</div><div style="color:var(--muted);font-size:14px;margin-top:8px">Transparency</div></div>
+        <div class="trust-item" data-aos="zoom-in" data-aos-delay="120" role="listitem"><div class="icon">✓</div><div style="color:var(--muted);font-size:14px;margin-top:8px">Reputation</div></div>
+        <div class="trust-item" data-aos="zoom-in" data-aos-delay="180" role="listitem"><div class="icon">✓</div><div style="color:var(--muted);font-size:14px;margin-top:8px">Professionalism</div></div>
+        <div class="trust-item" data-aos="zoom-in" data-aos-delay="240" role="listitem"><div class="icon">✓</div><div style="color:var(--muted);font-size:14px;margin-top:8px">Heart</div></div>
+      </div>
+
+      <div class="case-highlight" data-aos="fade-up" role="region" aria-label="Case highlight">
+        <strong>Case highlight</strong>
+        <p style="margin:8px 0;color:var(--muted)">A debut romance author was selected by three community book clubs within one month of placement, leading to lively discussions, seven new reviews, and a 25 percent rise in newsletter sign ups.</p>
+      </div>
+
+      <div style="margin-top:12px;color:var(--muted)">Add media logos or a one page case study here when available.</div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="container contact" id="contact" data-aos="fade-up">
+      <h2>Let us talk about your book</h2>
+      <div class="contact-inner">
+        <div>
+          <p class="intro">I would love to hear about your book and your goals. Every message is personally read and answered by me. No automated replies, no pushy sales, just a real conversation about your book.</p>
+
+          <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 28px rgba(30,30,47,0.04);margin-bottom:12px">
+            <strong>Office</strong>
+            <p style="margin:6px 0;color:var(--muted)">Email: <a href="mailto:courtneyrmartha@gmail.com">courtneyrmartha@gmail.com</a></p>
+            <p style="margin:6px 0;color:var(--muted)">Response time: I read and reply personally to every message within 48 hours.</p>
+          </div>
+
+          <img src="profileee.jpg" alt="Courtney headshot thumbnail" style="border-radius:10px;display:block" width="250" height="300">
+        </div>
+
+        <form onsubmit="handleSubmit(event)" aria-label="Contact form">
+          <input type="text" id="name" placeholder="Full name — e.g. Jane Arthur" required>
+          <input type="email" id="email" placeholder="Email address — e.g. jane@example.com" required>
+          <input type="text" id="title" placeholder="Book title and genre — e.g. The Stone Horse, historical fiction">
+          <textarea id="message" placeholder="Short description of your book and what you need help with"></textarea>
+          <button class="submit" type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- signature animation SVG -->
+      <svg class="signature" viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path id="sigPath" d="M10 90 Q80 30 150 90 T290 90"/>
+        </g>
+      </svg>
+    </section>
+
+    <!-- EXTRAS -->
+    <section class="container" id="extras" data-aos="fade-up">
+      <h3>Trust builders and extras</h3>
+      <div class="extras-grid">
+        <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 28px rgba(30,30,47,0.04)">Ethical statement: I believe in honest, reader driven marketing that respects authors and audiences alike</div>
+        <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 28px rgba(30,30,47,0.04)">Featured books carousel showing covers of select projects</div>
+        <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 28px rgba(30,30,47,0.04)">Press mentions and logos</div>
+      </div>
+
+      <div style="margin-top:12px" class="featured">
+        <img src="91qynloe1gL._SL1500_.jpg" alt="The Last Ranger: An Epic Fantasy Novel (Ranger of the Titan Wilds, Book 1)">
+        <img src="81oH4-M9W+L._SL1500_.jpg" alt="Legend of Tal: A King's Bargain (Book 1 of an Epic Fantasy Series)">
+        <img src="71kmA+7kRqL._SL1368_.jpg" alt="Mystic Knight: Emergence (The Mystic Knight Book 1)">
+        <img src="81sxgPkksuL._SL1500_.jpg" alt="Dashing Devil: Hidden Hero">
+      </div>
+
+      <div style="margin-top:12px;color:var(--muted)">Suggested stat: Over 500 personalized reader introductions this year. Replace with exact numbers when ready.</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="max-width:900px;margin:0 auto;color:var(--muted)">
+        © <strong>Courtney R. Martha</strong> • Author Visibility and Book Marketing Specialist • <a href="mailto:courtneyrmartha@gmail.com">courtneyrmartha@gmail.com</a>
+        <div style="margin-top:8px"><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script>
+    AOS.init({ duration: 900, once: true, easing: 'ease-out-quart' });
+
+    // Smooth scroll to services when CTA clicked
+    document.getElementById('ctaTop').addEventListener('click', function(){
+      document.getElementById('services').scrollIntoView({behavior:'smooth'});
+    });
+
+    // Simple form handler - opens default email client
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const title = document.getElementById('title').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const subject = encodeURIComponent('Website inquiry from ' + name + ' - ' + (title || 'no title'));
+      const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nTitle: ' + title + '\n\nMessage:\n' + message);
+
+      window.location.href = `mailto:courtneyrmartha@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    // Signature path animation using GSAP
+    window.addEventListener('load', function(){
+      const path = document.getElementById('sigPath');
+      if (path) {
+        const length = path.getTotalLength();
+        path.style.strokeDasharray = length;
+        path.style.strokeDashoffset = length;
+        gsap.to(path, {strokeDashoffset:0, duration:2.2, ease:'power2.out'});
+      }
+    });
+  </script>
+</body>
+</html>
